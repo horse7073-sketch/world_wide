@@ -1,0 +1,70 @@
+.n0{
+    height: 662px;
+    width: 500px;
+    margin-left: 414px;
+    margin-top: -17px;
+    background-color: #eff3f2;
+}
+h1{
+    text-align: left;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.n1{
+    height: 50px;
+    width: 450px;
+    position: absolute;
+    top: 63px;
+    left: 440px;;
+}
+.n2{
+    height: 50px;
+    width: 450px;
+    position: absolute;
+    top: 137px;
+    left: 440px;
+}
+.n3{
+    height: 33px;
+    width: 450px;
+    position: absolute;
+    top: 218px;
+    left: 440px;;
+}
+.n4{
+    height: 50px;
+    width: 450px;
+    position: absolute;
+    top: 291px;
+    left: 440px;
+}
+.n5{
+    height: 142px;
+    width: 450px;
+    position: absolute;
+    top: 395px;
+    left: 440px;
+}
+.n6{  
+    height: 50px;
+    width: 450px;
+    position: absolute;
+    top: 561px;
+    left: 440px;
+    background-color: rgb(240, 180, 238);
+
+}
+.nn{
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    top: -15px;
+    left: -21px
+ 
+}
+.mo{
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    top: 30px;
+    left: 20px;  
+}

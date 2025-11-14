@@ -1,0 +1,26 @@
+.xoxo{
+    position: relative;
+    height: 100%;
+    width: 100%px;
+    background-color: rgb(255, 205, 212);
+}
+h1{
+position: absolute;
+top: 70px;
+left: 66px;
+}
+p{
+    position: absolute;
+    top: 134px;
+    left: 66px;
+    color: black;
+    width: 45%;
+}
+img{
+height: 400px;
+width: 400px;
+border: solid pink;
+position: absolute;
+top: 70px;
+left: 710px;
+}

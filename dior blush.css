@@ -1,0 +1,30 @@
+.o0{
+    height: 662px;
+    width: 500px;
+    margin-left: 414px;
+    background-color: #dad6d9;
+}
+.o1{
+    height: 30px;
+    width: 30px;
+    position: absolute;
+    top: 14px;
+    left: 32px;
+}
+.o2{
+    height: 350px;
+    width: 350px;
+    margin-top: 20px;
+    margin-left: 79px;
+}
+h1{
+    color: darkblue;
+}
+input{
+    width: 450px;
+    height: 45px;
+    background-color: orchid;
+    color: darkblue;
+    margin-top: -4px;
+    margin-left: 25px;
+}

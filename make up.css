@@ -1,0 +1,58 @@
+.logy{
+        background-color: white;
+        width: 336px;
+        height: 390px;
+        display: inline-block;
+        color: rgb(0, 4, 7);
+        margin-left: 70px;
+        margin-top: 28px;
+        border-radius: 5%;
+        box-shadow: 15px 15px 15px plum;
+}
+.logy:hover{
+    scale: 1.1;
+    transition: 0.2s;
+    background-color: rgb(240, 238, 238);
+}
+body{
+    background-color: rgb(214, 212, 214);
+}
+img{
+    height: 150px;
+    width: 150px;
+    margin-left: 89px;
+    margin-top: 10px;
+    border-radius: 10%;
+}
+h2{
+    text-align: center;
+    font-size: medium;
+    margin-top: 20px;
+}
+P{
+text-align: center;
+font-size: small;
+margin-top: 30px;
+}
+h3{
+    text-align: center;
+    font-size: x-large;
+    color: rgb(236, 36, 146);
+}
+input{
+    width: 100px;
+    height: 40px;
+    background-color: black;
+    color: rgb(241, 11, 211);
+    margin-left: 120px;
+    margin-top: 36px;
+}
+.v0{
+    height: 45px;
+    width: 400px;
+    border-radius: 20%;
+    color: orchid;
+    background-color: white;
+    margin-top: 22px;
+    margin-left: 76px;
+}
